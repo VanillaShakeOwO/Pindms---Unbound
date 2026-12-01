@@ -36,10 +36,25 @@ jobs:
         working-directory: unbound/dm-collections
         run: bunx --bun @unbound-app/cli build
 
+    
       - name: Prepare Pages artifact
         run: |
+          echo "Checking build output..."
+          find unbound/dm-collections/dist -maxdepth 4 -type f -print
+
+          test -f unbound/dm-collections/dist/manifest.json
+          test -f unbound/dm-collections/dist/index.js
+
+          rm -rf site
           mkdir -p site
           cp -R unbound/dm-collections/dist/. site/
+
+          echo "Published files:"
+          ls -lah site
+
+          test -f site/manifest.json
+          test -f site/index.js
+
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3

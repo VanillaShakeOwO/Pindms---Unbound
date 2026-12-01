@@ -33,12 +33,15 @@ jobs:
         run: bun install
 
       
+ 
       - name: Build plugin
         working-directory: unbound/dm-collections
         run: |
-          bunx --bun @unbound-app/cli build . --verbose
-          echo "Checking generated files..."
+          bunx --bun @unbound-app/cli build --verbose
+          echo "Generated files:"
           find dist -maxdepth 4 -type f -print
+          test -f dist/index.js
+
 
 
       - name: Prepare Pages artifact

@@ -1,12 +1,15 @@
-
 {
   "name": "dm-collections",
   "private": true,
   "type": "module",
+  "scripts": {
+    "build": "rollup -c"
+  },
   "devDependencies": {
     "@unbound-app/api": "latest",
     "@unbound-app/cli": "latest",
     "@types/react": "latest",
-    "react-native": "latest"
+    "react-native": "latest",
+    "rollup": "latest"
   }
 }

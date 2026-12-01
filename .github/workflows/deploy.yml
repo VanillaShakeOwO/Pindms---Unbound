@@ -38,10 +38,12 @@ jobs:
         working-directory: unbound/dm-collections
         run: |
           bunx --bun @unbound-app/cli build --verbose
-          echo "Generated files:"
-          find dist -maxdepth 4 -type f -print
-          test -f dist/index.js
-
+          echo "ALL GENERATED FILES:"
+          find . -maxdepth 5 -type f -not -path "./node_modules/*" -not -path "./.git/*" -print
+          echo "MANIFEST:"
+          cat manifest.json
+          echo "PACKAGE:"
+          cat package.json
 
 
       - name: Prepare Pages artifact

@@ -1,0 +1,14 @@
+{
+  "name": "dm-collections",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "ubd build"
+  },
+  "devDependencies": {
+    "@unbound-app/api": "latest",
+    "@unbound-app/cli": "latest",
+    "@types/react": "latest",
+    "react-native": "latest"
+  }
+}

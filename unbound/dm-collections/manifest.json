@@ -1,0 +1,16 @@
+{
+  "id": "vanillashake.dm-collections",
+  "name": "DM Collections",
+  "description": "Organize direct messages into named, color-coded collections.",
+  "authors": [
+    {
+      "name": "VanillaShakeOwO",
+      "id": "330556116"
+    }
+  ],
+  "version": "0.1.0",
+  "unbound": {
+    "min": "1.0.0"
+  },
+  "main": "index.tsx"
+}

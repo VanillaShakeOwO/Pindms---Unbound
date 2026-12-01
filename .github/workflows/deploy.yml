@@ -34,7 +34,7 @@ jobs:
 
       - name: Build plugin
         working-directory: unbound/dm-collections
-        run: bun run build
+        run: bunx --bun @unbound-app/cli build
 
       - name: Prepare Pages artifact
         run: |

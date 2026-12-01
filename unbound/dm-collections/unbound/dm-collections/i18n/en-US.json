@@ -1,8 +1,0 @@
-
-{
-  "DM_COLLECTIONS_SETTINGS": "DM Collections",
-  "DEFAULT_COLLECTION_COLOR": "Default collection color",
-  "DEFAULT_COLLECTION_COLOR_SUBTITLE": "Color used when creating a new collection.",
-  "SHOW_CHANNEL_IDS": "Show channel IDs",
-  "SHOW_CHANNEL_IDS_SUBTITLE": "Display saved Discord channel IDs in each collection."
-}
